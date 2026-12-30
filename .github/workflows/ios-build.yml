@@ -1,0 +1,29 @@
+
+name: My ChatGPT iPad Build
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: macos-15
+
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Show Xcode version
+        run: xcodebuild -version
+
+      - name: Build iPad Simulator
+        run: |
+          xcodebuild \
+            -project MyChatGPT.xcodeproj \
+            -scheme MyChatGPT \
+            -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' \
+            CODE_SIGNING_ALLOWED=NO \
+            build
