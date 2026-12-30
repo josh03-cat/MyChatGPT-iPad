@@ -25,5 +25,20 @@ jobs:
             -scheme MyChatGPT \
             -sdk iphonesimulator \
             -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath build \
             CODE_SIGNING_ALLOWED=NO \
             build
+
+      - name: Package simulator app
+        run: |
+          cd build/Build/Products/Debug-iphonesimulator
+          ditto -c -k --sequesterRsrc --keepParent \
+            MyChatGPT.app \
+            "$GITHUB_WORKSPACE/MyChatGPT-iPad-Simulator.zip"
+
+      - name: Upload build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: MyChatGPT-iPad-Simulator
+          path: MyChatGPT-iPad-Simulator.zip
+          retention-days: 7
