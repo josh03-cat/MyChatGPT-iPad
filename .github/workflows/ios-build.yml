@@ -41,3 +41,24 @@ jobs:
           name: MyChatGPT-iPad-Simulator
           path: MyChatGPT-iPad-Simulator.zip
           retention-days: 7
+
+  build-device:
+    runs-on: macos-26-intel
+
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Show Xcode version
+        run: xcodebuild -version
+
+      - name: Build iPad Device (unsigned)
+        run: |
+          xcodebuild \
+            -project MyChatGPT.xcodeproj \
+            -scheme MyChatGPT \
+            -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath build-device \
+            CODE_SIGNING_ALLOWED=NO \
+            build
