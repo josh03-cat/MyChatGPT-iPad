@@ -1,0 +1,29 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+		A10000000000000000000001 /* MyChatGPTApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyChatGPTApp.swift; sourceTree = "<group>"; };
+		A10000000000000000000002 /* ChatModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatModels.swift; sourceTree = "<group>"; };
+		A10000000000000000000003 /* ChatStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatStore.swift; sourceTree = "<group>"; };
+		A10000000000000000000004 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A10000000000000000000005 /* MyChatGPT.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MyChatGPT.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B10000000000000000000001 /* Sources */ = {isa = PBXGroup; children = (A10000000000000000000001, A10000000000000000000002, A10000000000000000000003, A10000000000000000000004,); path = MyChatGPT; sourceTree = "<group>"; };
+		B10000000000000000000002 = {isa = PBXGroup; children = (B10000000000000000000001, A10000000000000000000005,); sourceTree = "<group>"; };
+		C10000000000000000000001 /* MyChatGPTApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000001; };
+		C10000000000000000000002 /* ChatModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000002; };
+		C10000000000000000000003 /* ChatStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000003; };
+		C10000000000000000000004 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000004; };
+		D10000000000000000000001 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (C10000000000000000000001, C10000000000000000000002, C10000000000000000000003, C10000000000000000000004,); runOnlyForDeploymentPostprocessing = 0; };
+		E10000000000000000000001 /* MyChatGPT */ = {isa = PBXNativeTarget; buildConfigurationList = F10000000000000000000002; buildPhases = (D10000000000000000000001,); buildRules = (); dependencies = (); name = MyChatGPT; productName = MyChatGPT; productReference = A10000000000000000000005; productType = "com.apple.product-type.application"; };
+		E10000000000000000000002 /* Project */ = {isa = PBXProject; attributes = { LastUpgradeCheck = 1500; TargetAttributes = {E10000000000000000000001 = {CreatedOnToolsVersion = 15.0; }; }; }; buildConfigurationList = F10000000000000000000001; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base,); mainGroup = B10000000000000000000002; productRefGroup = B10000000000000000000002; projectDirPath = ""; projectRoot = ""; targets = (E10000000000000000000001,); };
+		F10000000000000000000001 /* Project config */ = {isa = XCConfigurationList; buildConfigurations = (F20000000000000000000001, F20000000000000000000002,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		F10000000000000000000002 /* Target config */ = {isa = XCConfigurationList; buildConfigurations = (F20000000000000000000003, F20000000000000000000004,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		F20000000000000000000001 = {isa = XCBuildConfiguration; buildSettings = {IPHONEOS_DEPLOYMENT_TARGET = 16.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; }; name = Debug; };
+		F20000000000000000000002 = {isa = XCBuildConfiguration; buildSettings = {IPHONEOS_DEPLOYMENT_TARGET = 16.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; }; name = Release; };
+		F20000000000000000000003 = {isa = XCBuildConfiguration; buildSettings = {GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "My ChatGPT"; INFOPLIST_KEY_UILaunchScreen_Generation = YES; PRODUCT_BUNDLE_IDENTIFIER = com.example.mychatgpt; PRODUCT_NAME = "$(TARGET_NAME)"; TARGETED_DEVICE_FAMILY = "2"; IPHONEOS_DEPLOYMENT_TARGET = 16.0; SWIFT_VERSION = 5.0; }; name = Debug; };
+		F20000000000000000000004 = {isa = XCBuildConfiguration; buildSettings = {GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "My ChatGPT"; INFOPLIST_KEY_UILaunchScreen_Generation = YES; PRODUCT_BUNDLE_IDENTIFIER = com.example.mychatgpt; PRODUCT_NAME = "$(TARGET_NAME)"; TARGETED_DEVICE_FAMILY = "2"; IPHONEOS_DEPLOYMENT_TARGET = 16.0; SWIFT_VERSION = 5.0; }; name = Release; };
+	};
+	rootObject = E10000000000000000000002;
+}
